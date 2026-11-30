@@ -22,7 +22,7 @@ A real-time 3D solar system simulation in C++ and OpenGL, with GLSL shaders, Pho
 - **GLSL** — vertex and fragment shaders
 - **GLEW / GLFW** — extension loading and windowing/input, via `nupengl.core`
 - **GLM** — vector and matrix math
-- **stb_image** — texture loading (single-header, vendored)
+- **stb_image** — texture loading (single-header, vendored — public domain, see [Credits](#credits))
 - **Visual Studio 2022** — build environment (MSVC, x64)
 - **NuGet** — `nupengl.core`, `nupengl.core.redist`, `glm`
 
@@ -54,7 +54,13 @@ The executable loads shaders from `shaders/` and textures from `textures/` relat
 
 ## Screenshots
 
-![Solar System](screenshots/solar-system.png)
+![The full system: Sun, eight planets, inclined elliptical orbit paths, and Saturn's rings](screenshots/solar-system.png)
+
+*The whole system at once — inclined elliptical orbit trails, Phong-lit planets, Saturn's banded rings, and the Sun's Fresnel corona.*
+
+![ET standing on Neptune](screenshots/solar-system-9.png)
+
+*Press `9`.*
 
 ## Project Structure
 
@@ -72,6 +78,15 @@ SolarSystem/
 └── textures/           # Planet surface maps
 screenshots/
 ```
+
+## Credits
+
+- **Planet and Moon textures** — [Solar System Scope](https://www.solarsystemscope.com/textures/),
+  licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **`stb_image.h`** — [Sean Barrett](https://github.com/nothings/stb) (nothings/stb),
+  released into the public domain (Unlicense), also available under MIT.
+- **Orbital parameters** — NASA planetary fact sheets; distances and radii
+  scaled for visual clarity rather than to true scale.
 
 ## About
 
