@@ -82,7 +82,8 @@ screenshots/
 ## Credits
 
 - **Planet and Moon textures** — [Solar System Scope](https://www.solarsystemscope.com/textures/),
-  licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+  licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/);
+  their maps are derived from NASA imagery and elevation data.
 - **`stb_image.h`** — [Sean Barrett](https://github.com/nothings/stb) (nothings/stb),
   released into the public domain (Unlicense), also available under MIT.
 - **Orbital parameters** — NASA planetary fact sheets; distances and radii
