@@ -1,0 +1,53 @@
+## Visual Studio / C++ build output
+
+# Visual Studio working directory
+.vs/
+
+# Build output
+x64/
+Win32/
+Debug/
+Release/
+bin/
+obj/
+ipch/
+
+# NuGet packages — restored by NuGet, not committed
+packages/
+*.nupkg
+
+# User-specific / per-machine files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+
+# Compiler / linker intermediates
+*.obj
+*.o
+*.lib
+*.exp
+*.pdb
+*.idb
+*.ilk
+*.tlog
+*.iobj
+*.ipdb
+*.pch
+*.res
+*.tli
+*.tlh
+*.exe
+*.dll
+
+# Logs and temp
+*.log
+*.tmp
+*.cache
+
+# OS cruft
+Thumbs.db
+desktop.ini
+.DS_Store
